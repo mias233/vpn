@@ -1,11 +1,1629 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from "../layouts/Layout.astro";
 ---
-
 <Layout>
-	<Welcome />
+  <nav class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m13 8-4 5h3l-1 4"/></svg></span>
+        <span class="brand-name">LifetimeFreeVPN</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#platforms">Platforms</a></li>
+        <li><a href="#servers">Servers</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#download">Download</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#download" class="btn btn-primary btn-sm nav-cta">Get VPN</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Trusted Free VPN &bull; No Credit Card</span>
+          <h1 class="hero-title">Secure Your Internet <span class="gradient-text">Forever.</span></h1>
+          <h1 class="hero-title hero-title-2">Lifetime Free VPN for Everyone.</h1>
+          <p class="hero-sub">Enjoy unlimited secure browsing with military-grade encryption, blazing-fast servers, zero logs, and complete online privacy &mdash; forever.</p>
+          <div class="hero-btns">
+            <a href="#download" class="btn btn-primary">Download Free <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ico16"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+            <a href="#features" class="btn btn-ghost">View Features</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item"><span class="dot"></span> AES-256 Encryption</div>
+            <div class="trust-item"><span class="dot"></span> Zero Logs</div>
+            <div class="trust-item"><span class="dot"></span> Unlimited Bandwidth</div>
+          </div>
+        </div>
+        <div class="hero-visual reveal reveal-right">
+          <div class="orbit orbit-1"></div>
+          <div class="orbit orbit-2"></div>
+          <div class="globe-wrap">
+            <svg class="globe" viewBox="0 0 200 200" fill="none" stroke="currentColor">
+              <circle cx="100" cy="100" r="86" stroke-width="1"/>
+              <ellipse cx="100" cy="100" rx="86" ry="34" stroke-width="1"/>
+              <ellipse cx="100" cy="100" rx="86" ry="62" stroke-width="1"/>
+              <ellipse cx="100" cy="100" rx="40" ry="86" stroke-width="1"/>
+              <ellipse cx="100" cy="100" rx="70" ry="86" stroke-width="1"/>
+              <line x1="14" y1="100" x2="186" y2="100" stroke-width="1"/>
+              <line x1="100" y1="14" x2="100" y2="186" stroke-width="1"/>
+            </svg>
+            <div class="core-shield">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+          </div>
+          <div class="float-card fc-1"><span class="fc-ico">&#128274;</span><div><b>256-bit</b><small>Encryption</small></div></div>
+          <div class="float-card fc-2"><span class="fc-ico">&#128065;</span><div><b>No Logs</b><small>Zero tracking</small></div></div>
+          <div class="float-card fc-3"><span class="fc-ico">&#9889;</span><div><b>Unlimited</b><small>Bandwidth</small></div></div>
+          <div class="float-card fc-4"><span class="fc-ico">&#127758;</span><div><b>Global</b><small>Servers</small></div></div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <section class="section-tight trusted" id="trusted">
+      <div class="container">
+        <p class="trusted-label reveal center">Trusted by thousands of users worldwide</p>
+        <div class="grid grid-4 stats-grid">
+          <div class="stat glass glass-hover reveal" data-delay="1"><div class="stat-num"><span class="counter" data-target="50" data-suffix="+">0</span></div><div class="stat-label">Countries</div></div>
+          <div class="stat glass glass-hover reveal" data-delay="2"><div class="stat-num"><span class="counter" data-target="1000" data-suffix="+">0</span></div><div class="stat-label">Servers</div></div>
+          <div class="stat glass glass-hover reveal" data-delay="3"><div class="stat-num"><span class="counter" data-target="10" data-suffix="M+">0</span></div><div class="stat-label">Protected Connections</div></div>
+          <div class="stat glass glass-hover reveal" data-delay="4"><div class="stat-num"><span class="counter" data-target="99.99" data-suffix="%" data-decimals="2">0</span></div><div class="stat-label">Uptime</div></div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <section class="section" id="features">
+      <div class="container">
+        <div class="sec-head center reveal">
+          <span class="eyebrow">Why LifetimeFreeVPN</span>
+          <h2 class="section-title center">Everything you need for total online freedom</h2>
+          <p class="section-sub center">Premium-grade privacy features that typical free VPNs simply cannot match &mdash; all included, forever free.</p>
+        </div>
+        <div class="grid grid-4 feature-grid">
+          <div class="fcard glass glass-hover reveal" data-delay="1"><div class="fc-icon i-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Military Grade Security</h3><p>AES-256 encryption secures every packet, so no one can read your traffic.</p></div>
+          <div class="fcard glass glass-hover reveal" data-delay="2"><div class="fc-icon i-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9.9 4.24A9.1 9.1 0 0 1 12 4c7 0 10 8 10 8a13 13 0 0 1-1.7 2.7"/><path d="M6.6 6.6A13 13 0 0 0 2 12s3 8 10 8a9 9 0 0 0 5.4-1.6"/><path d="m2 2 20 20"/></svg></div><h3>Zero Logs Policy</h3><p>We never collect, store or sell your browsing activity. Ever.</p></div>
+          <div class="fcard glass glass-hover reveal" data-delay="3"><div class="fc-icon i-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18.2 8A5 5 0 1 0 19 15c-1.5 0-2.5-1-3.5-2.5S13 9 11.5 9A5 5 0 1 0 5 15"/></svg></div><h3>Unlimited Bandwidth</h3><p>No speed caps and no data limits. Stream and download without limits.</p></div>
+          <div class="fcard glass glass-hover reveal" data-delay="1"><div class="fc-icon i-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div><h3>Lightning Fast</h3><p>Optimized global servers deliver blazing speeds with minimal latency.</p></div>
+          <div class="fcard glass glass-hover reveal" data-delay="2"><div class="fc-icon i-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.8 0"/></svg></div><h3>One Click Connect</h3><p>Instant secure connection to the fastest server with a single tap.</p></div>
+          <div class="fcard glass glass-hover reveal" data-delay="3"><div class="fc-icon i-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="22" height="12" rx="6"/><circle cx="8" cy="12" r="3"/></svg></div><h3>Kill Switch</h3><p>Blocks all traffic instantly if the VPN drops, preventing IP leaks.</p></div>
+          <div class="fcard glass glass-hover reveal" data-delay="1"><div class="fc-icon i-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><path d="M6 7h.01M6 17h.01"/></svg></div><h3>DNS Leak Protection</h3><p>Routes every DNS query through the tunnel for maximum privacy.</p></div>
+          <div class="fcard glass glass-hover reveal" data-delay="2"><div class="fc-icon i-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5-9 5-9-5 9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></div><h3>Multi Platform</h3><p>Windows, macOS, Android, iOS and Linux &mdash; protect every device.</p></div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <section class="section" id="why">
+      <div class="container">
+        <div class="sec-head center reveal">
+          <span class="eyebrow">Why Choose Us</span>
+          <h2 class="section-title center">LifetimeFreeVPN vs typical free VPNs</h2>
+          <p class="section-sub center">See how we outclass the limited, ad-filled free VPNs you are used to.</p>
+        </div>
+        <div class="compare glass reveal">
+          <div class="crow chead">
+            <div class="cc cfeat">Feature</div>
+            <div class="cc cus">LifetimeFreeVPN</div>
+            <div class="cc cthem">Typical Free VPN</div>
+          </div>
+          <div class="crow"><div class="cc cfeat">Unlimited Data</div><div class="cc cus"><span class="yes"></span></div><div class="cc cthem"><span class="no"></span></div></div>
+          <div class="crow"><div class="cc cfeat">No Ads</div><div class="cc cus"><span class="yes"></span></div><div class="cc cthem"><span class="no"></span></div></div>
+          <div class="crow"><div class="cc cfeat">No Logs</div><div class="cc cus"><span class="yes"></span></div><div class="cc cthem"><span class="no"></span></div></div>
+          <div class="crow"><div class="cc cfeat">Military Encryption</div><div class="cc cus"><span class="yes"></span></div><div class="cc cthem"><span class="partial">Limited</span></div></div>
+          <div class="crow"><div class="cc cfeat">Global Servers</div><div class="cc cus"><span class="yes"></span></div><div class="cc cthem"><span class="partial">Few</span></div></div>
+          <div class="crow"><div class="cc cfeat">Fast Speed</div><div class="cc cus"><span class="yes"></span></div><div class="cc cthem"><span class="partial">Slow</span></div></div>
+          <div class="crow"><div class="cc cfeat">Unlimited Devices</div><div class="cc cus"><span class="yes"></span></div><div class="cc cthem"><span class="partial">Limited</span></div></div>
+          <div class="crow"><div class="cc cfeat">Kill Switch</div><div class="cc cus"><span class="yes"></span></div><div class="cc cthem"><span class="no"></span></div></div>
+          <div class="crow"><div class="cc cfeat">DNS Protection</div><div class="cc cus"><span class="yes"></span></div><div class="cc cthem"><span class="no"></span></div></div>
+          <div class="crow"><div class="cc cfeat">Forever Free</div><div class="cc cus"><span class="yes"></span></div><div class="cc cthem"><span class="partial">Trial Only</span></div></div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <section class="section" id="benefits">
+      <div class="container benefits-wrap">
+        <div class="benefits-left reveal reveal-left">
+          <span class="eyebrow">VPN Benefits</span>
+          <h2 class="section-title">Reclaim your privacy in every moment online</h2>
+          <p class="section-sub">From public WiFi to online banking, LifetimeFreeVPN keeps your identity hidden and your data encrypted wherever you go.</p>
+          <a href="#download" class="btn btn-primary benefits-cta">Get Protected Free</a>
+        </div>
+        <div class="benefits-right reveal reveal-right">
+          <ul class="benefit-list">
+            <li class="benefit glass glass-hover"><span class="bcheck"></span> Anonymous Browsing</li>
+            <li class="benefit glass glass-hover"><span class="bcheck"></span> Secure Public WiFi</li>
+            <li class="benefit glass glass-hover"><span class="bcheck"></span> Bypass Restrictions</li>
+            <li class="benefit glass glass-hover"><span class="bcheck"></span> Protect Personal Data</li>
+            <li class="benefit glass glass-hover"><span class="bcheck"></span> Hide IP Address</li>
+            <li class="benefit glass glass-hover"><span class="bcheck"></span> Unlimited Streaming</li>
+            <li class="benefit glass glass-hover"><span class="bcheck"></span> Online Banking Security</li>
+            <li class="benefit glass glass-hover"><span class="bcheck"></span> Gaming Protection</li>
+            <li class="benefit glass glass-hover"><span class="bcheck"></span> Remote Work Security</li>
+            <li class="benefit glass glass-hover"><span class="bcheck"></span> Private Downloads</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <section class="section" id="how">
+      <div class="container">
+        <div class="sec-head center reveal">
+          <span class="eyebrow">How It Works</span>
+          <h2 class="section-title center">Secure in three simple steps</h2>
+          <p class="section-sub center">No configuration, no complexity. Get protected in under a minute.</p>
+        </div>
+        <div class="steps">
+          <div class="step glass glass-hover reveal" data-delay="1"><div class="step-num">1</div><div class="step-ico i-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></div><h3>Download</h3><p>Grab the free app for your device in seconds.</p></div>
+          <div class="step-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+          <div class="step glass glass-hover reveal" data-delay="2"><div class="step-num">2</div><div class="step-ico i-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 12h8"/><path d="M12 8v8"/></svg></div><h3>Install</h3><p>One-click install with zero configuration required.</p></div>
+          <div class="step-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+          <div class="step glass glass-hover reveal" data-delay="3"><div class="step-num">3</div><div class="step-ico i-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.8 0"/></svg></div><h3>Connect</h3><p>Tap connect and browse securely, anywhere in the world.</p></div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <section class="section" id="platforms">
+      <div class="container">
+        <div class="sec-head center reveal">
+          <span class="eyebrow">Supported Platforms</span>
+          <h2 class="section-title center">One account, all your devices</h2>
+          <p class="section-sub center">Native apps and browser extensions with unlimited simultaneous connections.</p>
+        </div>
+        <div class="grid grid-4 platform-grid">
+          <div class="pcard glass glass-hover reveal" data-delay="1"><div class="p-ico i-blue"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.5 4.5v7H3zM12 4.2 21 3v8.5h-9zM3 12.5h7.5v7L3 18.5zM12 12.5h9V21l-9-1.2z"/></svg></div><h3>Windows</h3><p>Windows 10 and 11 desktop app.</p><a href="#download" class="btn btn-ghost btn-sm">Download</a></div>
+          <div class="pcard glass glass-hover reveal" data-delay="2"><div class="p-ico i-cyan"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.8c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.9-3-.8c-1.5 0-2.9.9-3.7 2.3-1.6 2.7-.4 6.8 1.1 9 .7 1.1 1.6 2.3 2.7 2.2 1.1 0 1.5-.7 2.8-.7s1.6.7 2.8.7 1.9-1.1 2.6-2.1c.8-1.2 1.2-2.3 1.2-2.4-.1 0-2.3-.9-2.4-3.5zM14.2 6c.6-.7 1-1.7.9-2.7-.9 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6 1 .1 1.9-.5 2.5-1.2z"/></svg></div><h3>macOS</h3><p>Optimized for Apple Silicon and Intel.</p><a href="#download" class="btn btn-ghost btn-sm">Download</a></div>
+          <div class="pcard glass glass-hover reveal" data-delay="3"><div class="p-ico i-purple"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 9h12v8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zM9 21h6M7.5 9 6 6M16.5 9 18 6M9.5 5.5h.01M14.5 5.5h.01"/><rect x="6" y="9" width="12" height="10" rx="2"/></svg></div><h3>Android</h3><p>Android 8.0 and above.</p><a href="#download" class="btn btn-ghost btn-sm">Download</a></div>
+          <div class="pcard glass glass-hover reveal" data-delay="1"><div class="p-ico i-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div><h3>iPhone</h3><p>iOS 14 and above for iPhone and iPad.</p><a href="#download" class="btn btn-ghost btn-sm">Download</a></div>
+          <div class="pcard glass glass-hover reveal" data-delay="2"><div class="p-ico i-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="m7 9 3 3-3 3"/><path d="M13 15h4"/></svg></div><h3>Linux</h3><p>Ubuntu, Debian, Fedora and more.</p><a href="#download" class="btn btn-ghost btn-sm">Download</a></div>
+          <div class="pcard glass glass-hover reveal" data-delay="3"><div class="p-ico i-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2"/><path d="M12 8.8h8.5M8.6 13.7 4.4 6.9M15.4 13.7l-4.2 7"/></svg></div><h3>Chrome Extension</h3><p>Lightweight proxy for Chrome.</p><a href="#download" class="btn btn-ghost btn-sm">Add to Chrome</a></div>
+          <div class="pcard glass glass-hover reveal" data-delay="1"><div class="p-ico i-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M4 14c3 2 8 3 12 0 2-1.5 3-4 1-6"/></svg></div><h3>Edge Extension</h3><p>Secure browsing for Microsoft Edge.</p><a href="#download" class="btn btn-ghost btn-sm">Add to Edge</a></div>
+          <div class="pcard glass glass-hover reveal" data-delay="2"><div class="p-ico i-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M16 7c-2-1-5-1-7 1s-2 5 0 7"/><path d="M12 3c4 1 7 4 6 9"/></svg></div><h3>Firefox Extension</h3><p>Privacy add-on for Firefox.</p><a href="#download" class="btn btn-ghost btn-sm">Add to Firefox</a></div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <section class="section" id="servers">
+      <div class="container">
+        <div class="sec-head center reveal">
+          <span class="eyebrow">Global Network</span>
+          <h2 class="section-title">Servers in <span class="gradient-text">50+ Countries</span></h2>
+          <p class="section-sub">Connect to any of our 1000+ high-speed servers worldwide. Low latency, unlimited bandwidth, always encrypted.</p>
+        </div>
+
+        <!-- Server Search and Filters -->
+        <div class="server-filters-wrap glass reveal">
+          <div class="search-box-wrap">
+            <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input type="text" id="serverSearchInput" placeholder="Search country or city..." aria-label="Search servers" />
+          </div>
+          <div class="region-tabs" id="regionTabs">
+            <button class="region-btn active" data-region="all">All Locations</button>
+            <button class="region-btn" data-region="americas">Americas</button>
+            <button class="region-btn" data-region="europe">Europe</button>
+            <button class="region-btn" data-region="asia">Asia-Pacific</button>
+          </div>
+        </div>
+
+        <div class="servers glass reveal" id="serversList">
+          <div class="srow shead">
+            <span class="scountry">Location</span><span class="scity">City</span><span class="sping">Ping</span><span class="sload">Load</span><span class="sact"></span>
+          </div>
+          <div class="srow server-row reveal" data-region="americas" data-country="United States" data-city="New York" data-ping="12" data-load="24" data-ip="104.244.42.1" data-flag="US">
+            <span class="scountry"><b class="sflag">US</b> United States</span>
+            <span class="scity">New York</span>
+            <span class="sping"><i class="pdot good"></i><span class="ping-text">12 ms</span></span>
+            <span class="sload"><span class="sbar"><b style="width:24%"></b></span>24%</span>
+            <button class="btn btn-ghost btn-sm btn-connect-server">Connect</button>
+          </div>
+          <div class="srow server-row reveal" data-region="americas" data-country="United States" data-city="Los Angeles" data-ping="18" data-load="31" data-ip="104.244.42.2" data-flag="US">
+            <span class="scountry"><b class="sflag">US</b> United States</span>
+            <span class="scity">Los Angeles</span>
+            <span class="sping"><i class="pdot good"></i><span class="ping-text">18 ms</span></span>
+            <span class="sload"><span class="sbar"><b style="width:31%"></b></span>31%</span>
+            <button class="btn btn-ghost btn-sm btn-connect-server">Connect</button>
+          </div>
+          <div class="srow server-row reveal" data-region="europe" data-country="United Kingdom" data-city="London" data-ping="22" data-load="28" data-ip="104.244.42.3" data-flag="UK">
+            <span class="scountry"><b class="sflag">UK</b> United Kingdom</span>
+            <span class="scity">London</span>
+            <span class="sping"><i class="pdot good"></i><span class="ping-text">22 ms</span></span>
+            <span class="sload"><span class="sbar"><b style="width:28%"></b></span>28%</span>
+            <button class="btn btn-ghost btn-sm btn-connect-server">Connect</button>
+          </div>
+          <div class="srow server-row reveal" data-region="europe" data-country="Germany" data-city="Frankfurt" data-ping="26" data-load="42" data-ip="104.244.42.4" data-flag="DE">
+            <span class="scountry"><b class="sflag">DE</b> Germany</span>
+            <span class="scity">Frankfurt</span>
+            <span class="sping"><i class="pdot mid"></i><span class="ping-text">26 ms</span></span>
+            <span class="sload"><span class="sbar"><b style="width:42%"></b></span>42%</span>
+            <button class="btn btn-ghost btn-sm btn-connect-server">Connect</button>
+          </div>
+          <div class="srow server-row reveal" data-region="europe" data-country="Netherlands" data-city="Amsterdam" data-ping="24" data-load="37" data-ip="104.244.42.5" data-flag="NL">
+            <span class="scountry"><b class="sflag">NL</b> Netherlands</span>
+            <span class="scity">Amsterdam</span>
+            <span class="sping"><i class="pdot good"></i><span class="ping-text">24 ms</span></span>
+            <span class="sload"><span class="sbar"><b style="width:37%"></b></span>37%</span>
+            <button class="btn btn-ghost btn-sm btn-connect-server">Connect</button>
+          </div>
+          <div class="srow server-row reveal" data-region="europe" data-country="France" data-city="Paris" data-ping="29" data-load="45" data-ip="104.244.42.6" data-flag="FR">
+            <span class="scountry"><b class="sflag">FR</b> France</span>
+            <span class="scity">Paris</span>
+            <span class="sping"><i class="pdot mid"></i><span class="ping-text">29 ms</span></span>
+            <span class="sload"><span class="sbar"><b style="width:45%"></b></span>45%</span>
+            <button class="btn btn-ghost btn-sm btn-connect-server">Connect</button>
+          </div>
+          <div class="srow server-row reveal" data-region="americas" data-country="Canada" data-city="Toronto" data-ping="20" data-load="33" data-ip="104.244.42.7" data-flag="CA">
+            <span class="scountry"><b class="sflag">CA</b> Canada</span>
+            <span class="scity">Toronto</span>
+            <span class="sping"><i class="pdot good"></i><span class="ping-text">20 ms</span></span>
+            <span class="sload"><span class="sbar"><b style="width:33%"></b></span>33%</span>
+            <button class="btn btn-ghost btn-sm btn-connect-server">Connect</button>
+          </div>
+          <div class="srow server-row reveal" data-region="asia" data-country="Japan" data-city="Tokyo" data-ping="96" data-load="52" data-ip="104.244.42.8" data-flag="JP">
+            <span class="scountry"><b class="sflag">JP</b> Japan</span>
+            <span class="scity">Tokyo</span>
+            <span class="sping"><i class="pdot mid"></i><span class="ping-text">96 ms</span></span>
+            <span class="sload"><span class="sbar"><b style="width:52%"></b></span>52%</span>
+            <button class="btn btn-ghost btn-sm btn-connect-server">Connect</button>
+          </div>
+          <div class="srow server-row reveal" data-region="asia" data-country="Singapore" data-city="Singapore" data-ping="110" data-load="48" data-ip="104.244.42.9" data-flag="SG">
+            <span class="scountry"><b class="sflag">SG</b> Singapore</span>
+            <span class="scity">Singapore</span>
+            <span class="sping"><i class="pdot mid"></i><span class="ping-text">110 ms</span></span>
+            <span class="sload"><span class="sbar"><b style="width:48%"></b></span>48%</span>
+            <button class="btn btn-ghost btn-sm btn-connect-server">Connect</button>
+          </div>
+          <div class="srow server-row reveal" data-region="asia" data-country="Australia" data-city="Sydney" data-ping="140" data-load="60" data-ip="104.244.42.10" data-flag="AU">
+            <span class="scountry"><b class="sflag">AU</b> Australia</span>
+            <span class="scity">Sydney</span>
+            <span class="sping"><i class="pdot high"></i><span class="ping-text">140 ms</span></span>
+            <span class="sload"><span class="sbar"><b style="width:60%"></b></span>60%</span>
+            <button class="btn btn-ghost btn-sm btn-connect-server">Connect</button>
+          </div>
+          <div class="srow server-row reveal" data-region="asia" data-country="UAE" data-city="Dubai" data-ping="88" data-load="55" data-ip="104.244.42.11" data-flag="AE">
+            <span class="scountry"><b class="sflag">AE</b> UAE</span>
+            <span class="scity">Dubai</span>
+            <span class="sping"><i class="pdot mid"></i><span class="ping-text">88 ms</span></span>
+            <span class="sload"><span class="sbar"><b style="width:55%"></b></span>55%</span>
+            <button class="btn btn-ghost btn-sm btn-connect-server">Connect</button>
+          </div>
+          <div class="srow server-row reveal" data-region="americas" data-country="Brazil" data-city="Sao Paulo" data-ping="130" data-load="39" data-ip="104.244.42.12" data-flag="BR">
+            <span class="scountry"><b class="sflag">BR</b> Brazil</span>
+            <span class="scity">Sao Paulo</span>
+            <span class="sping"><i class="pdot high"></i><span class="ping-text">130 ms</span></span>
+            <span class="sload"><span class="sbar"><b style="width:39%"></b></span>39%</span>
+            <button class="btn btn-ghost btn-sm btn-connect-server">Connect</button>
+          </div>
+        </div>
+        <p class="servers-note reveal">Showing 12 of 1000+ servers across 50+ countries. <a href="#download">Get the app</a> to browse the full network.</p>
+      </div>
+    </section>
+    <div class="divider"></div>
+
+    <section class="section" id="performance">
+      <div class="container">
+        <div class="sec-head center reveal">
+          <span class="eyebrow">Interactive Console</span>
+          <h2 class="section-title center">Simulate Connection in Real-Time</h2>
+          <p class="section-sub center">Toggle the VPN switch below, choose protocols, and test speeds to see our optimized network in action.</p>
+        </div>
+        
+        <!-- Interactive Dashboard -->
+        <div class="dash glass reveal" id="vpnDashboard">
+          <div class="dash-top">
+            <div class="dash-status-wrap">
+              <span class="live-dot" id="dashLiveDot"></span>
+              <span id="dashStatusText">STATUS: DISCONNECTED</span>
+            </div>
+            
+            <!-- Protocol Selector -->
+            <div class="protocol-selector">
+              <button class="proto-btn active" data-protocol="wireguard">WireGuard</button>
+              <button class="proto-btn" data-protocol="openvpn">OpenVPN</button>
+              <button class="proto-btn" data-protocol="ikev2">IKEv2</button>
+            </div>
+          </div>
+          
+          <div class="dash-body">
+            <!-- Center Shield Toggle -->
+            <div class="toggle-container">
+              <button id="vpnToggleBtn" class="vpn-toggle-btn disconnected" aria-label="Toggle VPN Connection">
+                <div class="vpn-toggle-glow"></div>
+                <div class="vpn-toggle-inner">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="shield-icon">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    <path d="m9 12 2 2 4-4" class="shield-check" style="display: none;"/>
+                  </svg>
+                  <span class="toggle-text" id="toggleButtonText">TAP TO CONNECT</span>
+                </div>
+              </button>
+            </div>
+            
+            <!-- Info Panel -->
+            <div class="info-panel">
+              <div class="ip-info">
+                <div class="ip-block">
+                  <span class="ip-label">YOUR EXPOSED IP</span>
+                  <span class="ip-val warning-text" id="exposedIp">182.72.102.14</span>
+                  <span class="ip-loc" id="exposedLoc">Chennai, India</span>
+                </div>
+                <div class="ip-arrow">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                  </svg>
+                </div>
+                <div class="ip-block">
+                  <span class="ip-label">VPN SECURE IP</span>
+                  <span class="ip-val muted-text" id="secureIp">---.---.---.---</span>
+                  <span class="ip-loc" id="secureLoc">Tunnel Inactive</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Metrics Grid -->
+          <div class="grid grid-3 dash-metrics">
+            <div class="metric">
+              <div class="metric-label">Download Speed</div>
+              <div class="metric-val"><span id="speedDownload">0.0</span> <i>Mbps</i></div>
+              <div class="bar"><span id="barDownload" style="width: 0%"></span></div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">Upload Speed</div>
+              <div class="metric-val"><span id="speedUpload">0.0</span> <i>Mbps</i></div>
+              <div class="bar"><span id="barUpload" style="width: 0%"></span></div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">Latency (Ping)</div>
+              <div class="metric-val"><span id="pingVal">--</span> <i>ms</i></div>
+              <div class="bar"><span id="barPing" style="width: 0%"></span></div>
+            </div>
+          </div>
+          
+          <!-- Visual Line Graph -->
+          <div class="canvas-wrap">
+            <div class="canvas-label">Live Traffic Throughput</div>
+            <canvas id="trafficGraph" height="80"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <section class="section" id="security">
+      <div class="container security-wrap">
+        <div class="security-visual reveal reveal-left">
+          <div class="sec-rings"><span></span><span></span><span></span></div>
+          <div class="sec-lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.6"/></svg></div>
+          <div class="sec-tag st-1">AES-256</div>
+          <div class="sec-tag st-2">WireGuard</div>
+          <div class="sec-tag st-3">Zero Logs</div>
+        </div>
+        <div class="security-copy reveal reveal-right">
+          <span class="eyebrow">Security</span>
+          <h2 class="section-title">Encryption trusted by security experts</h2>
+          <p class="section-sub">Military-grade AES-256 encryption keeps your internet traffic private and secure. Our zero-log policy ensures that your online activities remain yours alone.</p>
+          <div class="grid grid-2 sec-feats">
+            <div class="sfeat"><span class="bcheck"></span> AES-256 Encryption</div>
+            <div class="sfeat"><span class="bcheck"></span> OpenVPN</div>
+            <div class="sfeat"><span class="bcheck"></span> WireGuard</div>
+            <div class="sfeat"><span class="bcheck"></span> DNS Protection</div>
+            <div class="sfeat"><span class="bcheck"></span> IPv6 Leak Protection</div>
+            <div class="sfeat"><span class="bcheck"></span> Kill Switch</div>
+            <div class="sfeat"><span class="bcheck"></span> Perfect Forward Secrecy</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="sec-head center reveal">
+          <span class="eyebrow">Customer Reviews</span>
+          <h2 class="section-title center">Loved by millions worldwide</h2>
+          <p class="section-sub center">Rated 4.9 out of 5 across app stores and review platforms.</p>
+        </div>
+        <div class="grid grid-4 review-grid">
+          <div class="rcard glass glass-hover reveal" data-delay="1"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rtext">The fastest free VPN I have ever used.</p><div class="ruser"><span class="avatar av1">JM</span><div><b>James Miller</b><small>Verified user</small></div></div></div>
+          <div class="rcard glass glass-hover reveal" data-delay="2"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rtext">Finally a VPN with unlimited bandwidth.</p><div class="ruser"><span class="avatar av2">SC</span><div><b>Sofia Chen</b><small>Verified user</small></div></div></div>
+          <div class="rcard glass glass-hover reveal" data-delay="3"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rtext">Beautiful interface and incredible speed.</p><div class="ruser"><span class="avatar av3">AR</span><div><b>Aditya Rao</b><small>Verified user</small></div></div></div>
+          <div class="rcard glass glass-hover reveal" data-delay="4"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rtext">Perfect for work and streaming.</p><div class="ruser"><span class="avatar av4">EK</span><div><b>Emma Kowalski</b><small>Verified user</small></div></div></div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="sec-head center reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section-title center">Frequently asked questions</h2>
+          <p class="section-sub center">Everything you need to know about LifetimeFreeVPN.</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item glass reveal"><button class="faq-q" type="button">Is it really free forever?<span class="faq-ico"></span></button><div class="faq-a"><p>Yes. LifetimeFreeVPN is 100% free with no hidden fees, no trials and no credit card required. Our core privacy features stay free permanently.</p></div></div>
+          <div class="faq-item glass reveal"><button class="faq-q" type="button">Do you collect logs?<span class="faq-ico"></span></button><div class="faq-a"><p>No. We operate a strict zero-log policy and never track, store or share your browsing activity, connection timestamps or IP address.</p></div></div>
+          <div class="faq-item glass reveal"><button class="faq-q" type="button">Can I stream?<span class="faq-ico"></span></button><div class="faq-a"><p>Absolutely. With unlimited bandwidth and high-speed servers you can stream in HD and 4K without buffering or throttling.</p></div></div>
+          <div class="faq-item glass reveal"><button class="faq-q" type="button">How many devices?<span class="faq-ico"></span></button><div class="faq-a"><p>Unlimited. Connect as many devices as you like at the same time on a single free account.</p></div></div>
+          <div class="faq-item glass reveal"><button class="faq-q" type="button">Which countries are supported?<span class="faq-ico"></span></button><div class="faq-a"><p>We operate 1000+ servers across 50+ countries worldwide, with new locations added regularly.</p></div></div>
+          <div class="faq-item glass reveal"><button class="faq-q" type="button">Can I use it on mobile?<span class="faq-ico"></span></button><div class="faq-a"><p>Yes. Native apps are available for Android and iOS, along with desktop apps and browser extensions.</p></div></div>
+          <div class="faq-item glass reveal"><button class="faq-q" type="button">How secure is it?<span class="faq-ico"></span></button><div class="faq-a"><p>Extremely. We use AES-256 encryption, WireGuard and OpenVPN protocols, a kill switch and DNS leak protection to keep you safe.</p></div></div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <section class="section" id="download">
+      <div class="container">
+        <div class="cta glass reveal">
+          <div class="cta-glow"></div>
+          <h2 class="cta-title">Start Browsing Securely Today</h2>
+          <p class="cta-sub">Download our client or generate standard credentials to connect using OpenVPN or WireGuard immediately.</p>
+          
+          <!-- Config Generator Box -->
+          <div class="config-generator glass" id="configGenerator">
+            <h3 class="config-title">Interactive Configuration Center</h3>
+            <p class="config-sub">Don't want to install another app? No problem. Generate and download client configuration profiles for standard OpenVPN / WireGuard applications.</p>
+            
+            <div class="config-form">
+              <div class="form-group">
+                <label for="configPlatform">1. Select Device</label>
+                <select id="configPlatform" class="form-select">
+                  <option value="windows">Windows (Standard Client)</option>
+                  <option value="macos">macOS (Tunnelblick / WireGuard)</option>
+                  <option value="android">Android (OpenVPN / WireGuard)</option>
+                  <option value="ios">iOS / iPhone (Standard app)</option>
+                  <option value="linux">Linux (Terminal config)</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="configServer">2. Select VPN Server</label>
+                <select id="configServer" class="form-select">
+                  <option value="US-NY">United States - New York</option>
+                  <option value="US-LA">United States - Los Angeles</option>
+                  <option value="UK-LD">United Kingdom - London</option>
+                  <option value="DE-FR">Germany - Frankfurt</option>
+                  <option value="NL-AM" selected>Netherlands - Amsterdam</option>
+                  <option value="JP-TK">Japan - Tokyo</option>
+                  <option value="SG-SG">Singapore</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="configProtocol">3. Select Protocol</label>
+                <select id="configProtocol" class="form-select">
+                  <option value="wireguard">WireGuard (.conf profile)</option>
+                  <option value="openvpn">OpenVPN (.ovpn profile)</option>
+                </select>
+              </div>
+            </div>
+            
+            <button class="btn btn-primary" id="btnGenerateConfig">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ico16"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Generate Profile
+            </button>
+            <div class="config-status" id="configStatus"></div>
+          </div>
+
+          <div class="cta-btns" style="margin-top: 40px;">
+            <a href="#download" class="btn btn-primary" id="btnDownloadClient">Download Client App</a>
+            <a href="#features" class="btn btn-ghost">Learn More</a>
+          </div>
+          <p class="cta-mini">No registration &bull; No logs &bull; Truly free config keys</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="divider"></div>
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m13 8-4 5h3l-1 4"/></svg></span><span class="brand-name">LifetimeFreeVPN</span></a>
+        <p class="footer-tag">Secure, unlimited and truly free VPN protection for everyone, everywhere.</p>
+        <div class="socials">
+          <a href="#" aria-label="GitHub" class="soc"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 8.8 21.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .8.1-.7.3-1.1.6-1.4-2.2-.2-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.8-2.4 4.7-4.6 4.9.3.3.6.9.6 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
+          <a href="#" aria-label="LinkedIn" class="soc"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21H21v-5.5c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H13z"/></svg></a>
+          <a href="#" aria-label="Twitter" class="soc"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.3 8.3L23 22h-6.6l-5.2-6.8L5.3 22H2l7.8-8.9L1.5 2h6.8l4.7 6.2zM17.7 20h1.8L7.4 3.9H5.5z"/></svg></a>
+          <a href="#" aria-label="Discord" class="soc"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.3 5.3A16 16 0 0 0 15.5 4l-.2.4a12 12 0 0 1 3.3 1.6c-3.6-1.7-8-1.7-11.6 0A12 12 0 0 1 10.3 4.4L10 4a16 16 0 0 0-3.8 1.3C3.3 9.6 2.5 13.7 2.9 17.8A16 16 0 0 0 7.8 20l.4-.6a10 10 0 0 1-1.7-.8l.4-.3c3.3 1.5 6.9 1.5 10.2 0l.4.3a10 10 0 0 1-1.7.8l.4.6a16 16 0 0 0 4.9-2.2c.5-4.8-.8-8.9-3.2-12.3zM9 15.5c-.8 0-1.4-.8-1.4-1.7S8.2 12 9 12s1.4.8 1.4 1.7-.6 1.8-1.4 1.8zm6 0c-.8 0-1.4-.8-1.4-1.7S14.2 12 15 12s1.4.8 1.4 1.7-.6 1.8-1.4 1.8z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div class="fcol"><h4>Product</h4><a href="#features">Features</a><a href="#servers">Servers</a><a href="#download">Pricing</a><a href="#download">Downloads</a></div>
+        <div class="fcol"><h4>Resources</h4><a href="#">Blog</a><a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#faq">Support</a></div>
+        <div class="fcol"><h4>Company</h4><a href="#">About</a><a href="#">Careers</a><a href="#">Contact</a></div>
+        <div class="fcol newsletter"><h4>Newsletter</h4><p>Get privacy tips and product updates.</p><form class="news-form" onsubmit="return false"><input type="email" placeholder="Enter your email" aria-label="Email" required /><button class="btn btn-primary btn-sm" type="submit">Subscribe</button></form></div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2025 LifetimeFreeVPN. All rights reserved.</p>
+      <p class="footer-legal"><a href="#">Privacy</a> &bull; <a href="#">Terms</a> &bull; <a href="#">Cookies</a></p>
+    </div>
+  </footer>
 </Layout>
+
+<style is:global>
+.ico16{width:18px;height:18px;}
+.nav{position:fixed; top:0; left:0; right:0; z-index:50; transition:background .3s, border-color .3s, backdrop-filter .3s; border-bottom:1px solid transparent;}
+.nav.scrolled{background:rgba(6,6,6,0.72); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border-bottom:1px solid var(--card-border);}
+.nav-inner{display:flex; align-items:center; justify-content:space-between; height:var(--nav-h);}
+.brand{display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; letter-spacing:-0.02em;}
+.brand-mark{width:34px; height:34px; display:grid; place-items:center; border-radius:10px; color:#fff; background:linear-gradient(135deg,var(--blue),var(--cyan)); box-shadow:0 8px 20px -6px rgba(255,255,255,0.7);}
+.brand-mark svg{width:20px; height:20px;}
+.nav-links{display:flex; align-items:center; gap:26px;}
+.nav-links a{color:var(--muted); font-size:15px; font-weight:500; transition:color .2s; position:relative;}
+.nav-links a:hover{color:#fff;}
+.nav-actions{display:flex; align-items:center; gap:14px;}
+.nav-toggle{display:none; flex-direction:column; gap:5px; background:none; border:0; cursor:pointer; padding:6px;}
+.nav-toggle span{width:24px; height:2px; background:#fff; border-radius:2px; transition:transform .3s, opacity .3s;}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle.open span:nth-child(2){opacity:0;}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.hero{position:relative; padding:calc(var(--nav-h) + 60px) 0 70px; overflow:hidden;}
+.hero-glow{position:absolute; top:-10%; left:50%; transform:translateX(-50%); width:900px; height:600px; background:radial-gradient(circle,rgba(255,255,255,0.22),transparent 60%); filter:blur(40px); pointer-events:none;}
+.hero-inner{display:grid; grid-template-columns:1.05fr 0.95fr; gap:40px; align-items:center;}
+.hero-title{font-size:clamp(38px,5.4vw,66px); line-height:1.04; font-weight:900;}
+.hero-title-2{background:linear-gradient(100deg,#fff,#9A9A9A); -webkit-background-clip:text; background-clip:text; color:transparent; margin-top:4px;}
+.hero-sub{color:var(--muted); font-size:19px; max-width:540px; margin-top:22px;}
+.hero-btns{display:flex; gap:14px; margin-top:30px; flex-wrap:wrap;}
+.hero-trust{display:flex; gap:22px; margin-top:26px; flex-wrap:wrap;}
+.trust-item{display:flex; align-items:center; gap:8px; font-size:14px; color:var(--muted);}
+.trust-item .dot{width:8px; height:8px; border-radius:50%; background:var(--cyan); box-shadow:0 0 10px var(--cyan);}
+.hero-visual{position:relative; height:460px; display:grid; place-items:center;}
+.globe-wrap{position:relative; width:300px; height:300px; display:grid; place-items:center; animation:floaty 6s ease-in-out infinite;}
+.globe{width:300px; height:300px; color:rgba(255,255,255,0.55); filter:drop-shadow(0 0 30px rgba(255,255,255,0.4));}
+.orbit{position:absolute; border:1px dashed rgba(255,255,255,0.35); border-radius:50%;}
+.orbit-1{width:400px; height:400px; animation:spin-slow 26s linear infinite;}
+.orbit-2{width:520px; height:520px; animation:spin-slow 40s linear infinite reverse;}
+.core-shield{position:absolute; width:96px; height:96px; display:grid; place-items:center; border-radius:24px; color:#fff; background:linear-gradient(135deg,var(--blue),var(--purple)); box-shadow:0 20px 50px -12px rgba(255,255,255,0.7);}
+.core-shield svg{width:48px; height:48px;}
+.float-card{position:absolute; display:flex; align-items:center; gap:10px; padding:12px 15px; border-radius:14px; background:rgba(14,14,14,0.7); border:1px solid var(--card-border); backdrop-filter:blur(12px); box-shadow:0 16px 40px -18px rgba(0,0,0,0.9);}
+.float-card b{display:block; font-size:15px; line-height:1.1;}
+.float-card small{color:var(--muted); font-size:12px;}
+.fc-ico{font-size:18px;}
+.fc-1{top:8%; left:-2%; animation:floaty 5s ease-in-out infinite;}
+.fc-2{top:20%; right:-4%; animation:floaty 6.5s ease-in-out infinite;}
+.fc-3{bottom:18%; left:-4%; animation:floaty 5.8s ease-in-out infinite;}
+.fc-4{bottom:6%; right:0%; animation:floaty 7s ease-in-out infinite;}
+.trusted-label{text-transform:uppercase; letter-spacing:0.16em; font-size:13px; color:var(--muted); margin-bottom:26px;}
+.stats-grid{gap:18px;}
+.stat{padding:28px 20px; text-align:center;}
+.stat-num{font-size:clamp(30px,3.4vw,44px); font-weight:900; background:linear-gradient(100deg,#DADADA,#FFFFFF); -webkit-background-clip:text; background-clip:text; color:transparent;}
+.stat-label{color:var(--muted); font-size:14px; margin-top:6px;}
+.sec-head{max-width:720px; margin-bottom:44px;}
+.sec-head .section-sub{margin-left:auto; margin-right:auto;}
+.fcard{padding:26px;}
+.fc-icon{width:52px; height:52px; border-radius:14px; display:grid; place-items:center; margin-bottom:16px;}
+.fc-icon svg{width:26px; height:26px;}
+.fcard h3{font-size:19px; margin-bottom:8px;}
+.fcard p{color:var(--muted); font-size:15px;}
+.i-blue{background:rgba(255,255,255,0.14); color:#DADADA; border:1px solid rgba(255,255,255,0.25);}
+.i-cyan{background:rgba(255,255,255,0.14); color:#FFFFFF; border:1px solid rgba(255,255,255,0.25);}
+.i-purple{background:rgba(255,255,255,0.14); color:#DADADA; border:1px solid rgba(255,255,255,0.25);}
+.compare{max-width:860px; margin:0 auto; overflow:hidden; padding:6px;}
+.crow{display:grid; grid-template-columns:1.6fr 1fr 1fr; align-items:center; padding:15px 22px; border-radius:12px;}
+.crow:not(.chead){border-top:1px solid var(--card-border);}
+.crow:not(.chead):hover{background:rgba(255,255,255,0.03);}
+.chead{font-weight:700; font-size:15px;}
+.cc{text-align:center;}
+.cfeat{text-align:left; color:var(--muted); font-weight:500;}
+.chead .cus{color:#DADADA;}
+.chead .cfeat{color:#fff;}
+.cus{position:relative;}
+.chead .cus{background:linear-gradient(180deg,rgba(255,255,255,0.16),transparent); border-radius:10px; padding:6px 0;}
+.yes,.no{display:inline-grid; place-items:center; width:26px; height:26px; border-radius:50%; font-size:14px; font-weight:800;}
+.yes{background:rgba(255,255,255,0.16); color:#FFFFFF;}
+.yes::before{content:"\2713";}
+.no{background:rgba(138,138,138,0.14); color:#8A8A8A;}
+.no::before{content:"\2717";}
+.partial{font-size:13px; color:#EDEDED; font-weight:600;}
+.benefits-wrap{display:grid; grid-template-columns:0.9fr 1.1fr; gap:44px; align-items:center;}
+.benefits-cta{margin-top:26px;}
+.benefit-list{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
+.benefit{display:flex; align-items:center; gap:11px; padding:15px 16px; font-size:15px; font-weight:500;}
+.bcheck{flex:none; display:inline-grid; place-items:center; width:22px; height:22px; border-radius:6px; background:linear-gradient(135deg,var(--blue),var(--cyan)); color:#fff; font-size:12px; font-weight:800;}
+.bcheck::before{content:"\2713";}
+.steps{display:flex; align-items:stretch; justify-content:center; gap:12px; flex-wrap:wrap;}
+.step{position:relative; flex:1; min-width:230px; max-width:320px; padding:32px 26px; text-align:center;}
+.step-num{position:absolute; top:16px; right:18px; font-size:44px; font-weight:900; color:rgba(255,255,255,0.06);}
+.step-ico{width:60px; height:60px; border-radius:16px; display:grid; place-items:center; margin:0 auto 16px;}
+.step-ico svg{width:28px; height:28px;}
+.step h3{font-size:20px; margin-bottom:8px;}
+.step p{color:var(--muted); font-size:15px;}
+.step-arrow{display:grid; place-items:center; color:var(--blue); width:34px;}
+.step-arrow svg{width:26px; height:26px;}
+.pcard{padding:26px; text-align:center; display:flex; flex-direction:column; align-items:center;}
+.p-ico{width:58px; height:58px; border-radius:16px; display:grid; place-items:center; margin-bottom:15px;}
+.p-ico svg{width:30px; height:30px;}
+.pcard h3{font-size:18px; margin-bottom:6px;}
+.pcard p{color:var(--muted); font-size:14px; margin-bottom:16px; flex:1;}
+.dash{padding:26px; max-width:960px; margin:0 auto;}
+.dash-top{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding-bottom:20px; margin-bottom:22px; border-bottom:1px solid var(--card-border);}
+.dash-status{display:flex; align-items:center; gap:9px; font-weight:600; font-size:15px;}
+.dash-server{color:var(--muted); font-size:14px;}
+.live-dot{width:9px; height:9px; border-radius:50%; background:#FFFFFF; box-shadow:0 0 0 0 rgba(255,255,255,0.6); animation:pulse-glow 1.8s infinite;}
+.metric{padding:18px; border-radius:14px; background:rgba(255,255,255,0.03); border:1px solid var(--card-border);}
+.metric-label{color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:0.08em;}
+.metric-val{font-size:30px; font-weight:800; margin:6px 0 12px; display:flex; align-items:baseline; gap:6px;}
+.metric-val i{font-size:14px; font-weight:600; color:var(--muted); font-style:normal;}
+.metric-val.ok{color:#FFFFFF; font-size:22px; align-items:center;}
+.bar{height:7px; border-radius:100px; background:rgba(255,255,255,0.08); overflow:hidden;}
+.bar span{display:block; height:100%; border-radius:100px; background:linear-gradient(90deg,var(--blue),var(--cyan)); width:0; transition:width 1.4s cubic-bezier(0.22,1,0.36,1);}
+.reveal:not(.in) .bar span{width:0 !important;}
+.security-wrap{display:grid; grid-template-columns:1fr 1.1fr; gap:50px; align-items:center;}
+.security-visual{position:relative; height:380px; display:grid; place-items:center;}
+.sec-lock{position:relative; z-index:2; width:130px; height:130px; display:grid; place-items:center; border-radius:32px; color:#fff; background:linear-gradient(135deg,var(--blue),var(--purple)); box-shadow:0 30px 70px -20px rgba(255,255,255,0.75);}
+.sec-lock svg{width:64px; height:64px;}
+.sec-rings{position:absolute; inset:0; display:grid; place-items:center;}
+.sec-rings span{position:absolute; border-radius:50%; border:1px solid rgba(255,255,255,0.28);}
+.sec-rings span:nth-child(1){width:200px; height:200px; animation:pulse-glow 4s ease-in-out infinite;}
+.sec-rings span:nth-child(2){width:290px; height:290px; animation:pulse-glow 4s ease-in-out infinite .6s;}
+.sec-rings span:nth-child(3){width:370px; height:370px; animation:pulse-glow 4s ease-in-out infinite 1.2s;}
+.sec-tag{position:absolute; z-index:3; padding:8px 14px; border-radius:100px; font-size:13px; font-weight:600; background:rgba(14,14,14,0.8); border:1px solid var(--card-border); backdrop-filter:blur(10px);}
+.st-1{top:14%; left:6%; animation:floaty 5s ease-in-out infinite;}
+.st-2{top:30%; right:4%; animation:floaty 6s ease-in-out infinite;}
+.st-3{bottom:16%; left:12%; animation:floaty 5.5s ease-in-out infinite;}
+.sec-feats{gap:12px; margin-top:26px;}
+.sfeat{display:flex; align-items:center; gap:10px; font-size:15px; font-weight:500;}
+.rcard{padding:24px; display:flex; flex-direction:column; gap:14px;}
+.stars{color:#EDEDED; letter-spacing:2px; font-size:16px;}
+.rtext{font-size:16px; font-weight:500; line-height:1.5; flex:1;}
+.ruser{display:flex; align-items:center; gap:11px;}
+.ruser b{font-size:14px; display:block;}
+.ruser small{color:var(--muted); font-size:12px;}
+.avatar{width:40px; height:40px; border-radius:50%; display:grid; place-items:center; font-size:14px; font-weight:700; color:#fff;}
+.av1{background:linear-gradient(135deg,#BFBFBF,#FFFFFF);}
+.av2{background:linear-gradient(135deg,#1C1C1C,#BFBFBF);}
+.av3{background:linear-gradient(135deg,#FFFFFF,#DADADA);}
+.av4{background:linear-gradient(135deg,#8A8A8A,#1C1C1C);}
+.faq-container{max-width:820px;}
+.faq-list{display:flex; flex-direction:column; gap:12px;}
+.faq-item{overflow:hidden;}
+.faq-q{width:100%; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:20px 24px; background:none; border:0; color:#fff; font-size:17px; font-weight:600; text-align:left; cursor:pointer;}
+.faq-ico{flex:none; position:relative; width:20px; height:20px;}
+.faq-ico::before,.faq-ico::after{content:""; position:absolute; background:var(--cyan); border-radius:2px; transition:transform .3s;}
+.faq-ico::before{top:9px; left:2px; width:16px; height:2px;}
+.faq-ico::after{left:9px; top:2px; width:2px; height:16px;}
+.faq-item.open .faq-ico::after{transform:scaleY(0);}
+.faq-a{max-height:0; overflow:hidden; transition:max-height .4s ease;}
+.faq-a p{padding:0 24px 22px; color:var(--muted); font-size:15px; line-height:1.6;}
+.faq-item.open{border-color:rgba(255,255,255,0.4);}
+.cta{position:relative; text-align:center; padding:64px 32px; overflow:hidden; border:1px solid rgba(255,255,255,0.28);}
+.cta-glow{position:absolute; inset:0; background:radial-gradient(600px circle at 50% 0%,rgba(255,255,255,0.22),transparent 60%),radial-gradient(500px circle at 50% 100%,rgba(255,255,255,0.2),transparent 60%); pointer-events:none;}
+.cta-title{position:relative; font-size:clamp(28px,4vw,46px); font-weight:900;}
+.cta-sub{position:relative; color:var(--muted); font-size:18px; max-width:560px; margin:16px auto 0;}
+.cta-btns{position:relative; display:flex; gap:14px; justify-content:center; margin-top:30px; flex-wrap:wrap;}
+.cta-mini{position:relative; color:var(--muted); font-size:14px; margin-top:20px;}
+.footer{position:relative; z-index:1; padding-top:20px;}
+.footer-top{display:grid; grid-template-columns:1.4fr 2fr; gap:40px; padding:50px 24px 40px;}
+.footer-tag{color:var(--muted); font-size:15px; max-width:300px; margin:16px 0 20px;}
+.socials{display:flex; gap:12px;}
+.soc{width:40px; height:40px; border-radius:10px; display:grid; place-items:center; background:rgba(255,255,255,0.05); border:1px solid var(--card-border); color:var(--muted); transition:all .25s;}
+.soc:hover{color:#fff; transform:translateY(-3px); border-color:rgba(255,255,255,0.5);}
+.soc svg{width:19px; height:19px;}
+.footer-cols{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
+.fcol h4{font-size:15px; margin-bottom:14px;}
+.fcol a{display:block; color:var(--muted); font-size:14px; padding:5px 0; transition:color .2s;}
+.fcol a:hover{color:#fff;}
+.newsletter p{color:var(--muted); font-size:14px; margin-bottom:12px;}
+.news-form{display:flex; gap:8px; flex-wrap:wrap;}
+.news-form input{flex:1; min-width:150px; padding:11px 14px; border-radius:10px; background:rgba(255,255,255,0.05); border:1px solid var(--card-border); color:#fff; font-size:14px; outline:none;}
+.news-form input:focus{border-color:rgba(255,255,255,0.6);}
+.news-form input::placeholder{color:#6E6E6E;}
+.footer-bottom{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; padding:22px 24px; border-top:1px solid var(--card-border); color:var(--muted); font-size:14px;}
+.footer-legal a{color:var(--muted); transition:color .2s;}
+.footer-legal a:hover{color:#fff;}
+@media (max-width:980px){
+  .nav-links{position:fixed; top:var(--nav-h); left:0; right:0; flex-direction:column; align-items:flex-start; gap:0; padding:10px 24px 20px; background:rgba(6,6,6,0.96); backdrop-filter:blur(16px); border-bottom:1px solid var(--card-border); transform:translateY(-140%); transition:transform .35s ease;}
+  .nav-links.open{transform:translateY(0);}
+  .nav-links li{width:100%;}
+  .nav-links a{display:block; padding:12px 0; width:100%; border-bottom:1px solid rgba(255,255,255,0.05);}
+  .nav-toggle{display:flex;}
+  .hero-inner{grid-template-columns:1fr; text-align:center;}
+  .hero-sub{margin-left:auto; margin-right:auto;}
+  .hero-btns,.hero-trust{justify-content:center;}
+  .benefits-wrap,.security-wrap{grid-template-columns:1fr; gap:34px;}
+  .footer-top{grid-template-columns:1fr; gap:30px;}
+  .footer-cols{grid-template-columns:repeat(2,1fr);}
+  .nav-cta{display:none;}
+}
+@media (max-width:640px){
+  .hero-visual{height:340px; transform:scale(0.82);}
+  .benefit-list{grid-template-columns:1fr;}
+  .crow{grid-template-columns:1.4fr 0.8fr 0.8fr; padding:13px 14px; font-size:14px;}
+  .footer-cols{grid-template-columns:1fr 1fr;}
+  .steps{flex-direction:column; align-items:center;}
+  .step-arrow{transform:rotate(90deg);}
+}
+</style>
+
+<script>
+  // 1. Navigation & Basic scroll effects
+  const nav = document.getElementById("nav");
+  const onScroll = () => { if (window.scrollY > 20) nav.classList.add("scrolled"); else nav.classList.remove("scrolled"); };
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+  const toggle = document.getElementById("navToggle");
+  const links = document.getElementById("navLinks");
+  toggle.addEventListener("click", () => { toggle.classList.toggle("open"); links.classList.toggle("open"); });
+  links.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => { toggle.classList.remove("open"); links.classList.remove("open"); }));
+
+  // 2. Intersection reveals
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+  document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+  // 3. Stats Counter
+  const animateCounter = (el) => {
+    const target = parseFloat(el.getAttribute("data-target"));
+    const decimals = parseInt(el.getAttribute("data-decimals") || "0", 10);
+    const suffix = el.getAttribute("data-suffix") || "";
+    const dur = 1600; const startT = performance.now();
+    const step = (now) => {
+      const prog = Math.min((now - startT) / dur, 1);
+      const eased = 1 - Math.pow(1 - prog, 3);
+      el.textContent = (target * eased).toFixed(decimals) + suffix;
+      if (prog < 1) requestAnimationFrame(step); else el.textContent = target.toFixed(decimals) + suffix;
+    };
+    requestAnimationFrame(step);
+  };
+  const cio = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { animateCounter(e.target); cio.unobserve(e.target); } });
+  }, { threshold: 0.5 });
+  document.querySelectorAll(".counter").forEach((el) => cio.observe(el));
+
+  // 4. FAQ accordion
+  document.querySelectorAll(".faq-q").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const item = btn.parentElement;
+      const panel = item.querySelector(".faq-a");
+      const isOpen = item.classList.contains("open");
+      document.querySelectorAll(".faq-item.open").forEach((it) => { it.classList.remove("open"); it.querySelector(".faq-a").style.maxHeight = null; });
+      if (!isOpen) { item.classList.add("open"); panel.style.maxHeight = panel.scrollHeight + "px"; }
+    });
+  });
+
+  // 5. Cursor Light & Aurora drift setup
+  const body = document.body;
+  const aurora = document.createElement("div"); aurora.className = "aurora";
+  ["a1","a2","a3"].forEach((c) => { const s = document.createElement("span"); s.className = c; aurora.appendChild(s); });
+  body.appendChild(aurora);
+  const grain = document.createElement("div"); grain.className = "grain"; body.appendChild(grain);
+  const bar = document.createElement("div"); bar.id = "scroll-progress"; body.appendChild(bar);
+  const de = document.documentElement;
+  const updateBar = () => { const m = de.scrollHeight - de.clientHeight; bar.style.width = (m > 0 ? (de.scrollTop / m) * 100 : 0) + "%"; };
+  updateBar(); window.addEventListener("scroll", updateBar, { passive: true });
+  const glow = document.createElement("div"); glow.id = "cursor-glow"; body.appendChild(glow);
+  window.addEventListener("mousemove", (e) => { glow.classList.add("on"); glow.style.transform = "translate3d(" + (e.clientX - 280) + "px," + (e.clientY - 280) + "px,0)"; });
+  window.addEventListener("mouseleave", () => glow.classList.remove("on"));
+  document.querySelectorAll(".glass-hover").forEach((card) => {
+    card.addEventListener("mousemove", (e) => { const r = card.getBoundingClientRect(); card.style.setProperty("--mx", (e.clientX - r.left) + "px"); card.style.setProperty("--my", (e.clientY - r.top) + "px"); });
+  });
+  const navA = Array.from(document.querySelectorAll(".nav-links a"));
+  const spy = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { const id = "#" + e.target.id; navA.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === id)); } });
+  }, { rootMargin: "-45% 0px -50% 0px" });
+  document.querySelectorAll("section[id]").forEach((s) => spy.observe(s));
+
+  // ==========================================
+  // NEW INTERACTIVE VPN WEBSITE LOGIC
+  // ==========================================
+  
+  // A. Server filtering & Search
+  const serverSearch = document.getElementById("serverSearchInput");
+  const regionTabs = document.getElementById("regionTabs");
+  const serverRows = document.querySelectorAll(".server-row");
+
+  let activeRegion = "all";
+  let searchQuery = "";
+
+  const filterServers = () => {
+    serverRows.forEach((row) => {
+      const region = row.getAttribute("data-region");
+      const country = row.getAttribute("data-country").toLowerCase();
+      const city = row.getAttribute("data-city").toLowerCase();
+      
+      const regionMatches = activeRegion === "all" || region === activeRegion;
+      const searchMatches = country.includes(searchQuery) || city.includes(searchQuery);
+
+      if (regionMatches && searchMatches) {
+        row.style.display = "grid";
+      } else {
+        row.style.display = "none";
+      }
+    });
+  };
+
+  if (serverSearch) {
+    serverSearch.addEventListener("input", (e) => {
+      searchQuery = e.target.value.toLowerCase().trim();
+      filterServers();
+    });
+  }
+
+  if (regionTabs) {
+    regionTabs.querySelectorAll(".region-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        regionTabs.querySelector(".region-btn.active").classList.remove("active");
+        btn.classList.add("active");
+        activeRegion = btn.getAttribute("data-region");
+        filterServers();
+      });
+    });
+  }
+
+  // B. Server Ping Live Sim
+  setInterval(() => {
+    serverRows.forEach((row) => {
+      const basePing = parseInt(row.getAttribute("data-ping"), 10);
+      const fluctuation = Math.floor(Math.random() * 5) - 2; // -2ms to +2ms
+      const newPing = Math.max(2, basePing + fluctuation);
+      const pingTextSpan = row.querySelector(".ping-text");
+      if (pingTextSpan) {
+        pingTextSpan.textContent = newPing + " ms";
+      }
+    });
+  }, 2500);
+
+  // C. Interactive Connection Dashboard
+  const vpnToggleBtn = document.getElementById("vpnToggleBtn");
+  const toggleButtonText = document.getElementById("toggleButtonText");
+  const dashLiveDot = document.getElementById("dashLiveDot");
+  const dashStatusText = document.getElementById("dashStatusText");
+  const exposedIp = document.getElementById("exposedIp");
+  const exposedLoc = document.getElementById("exposedLoc");
+  const secureIp = document.getElementById("secureIp");
+  const secureLoc = document.getElementById("secureLoc");
+  const speedDownload = document.getElementById("speedDownload");
+  const speedUpload = document.getElementById("speedUpload");
+  const pingVal = document.getElementById("pingVal");
+  
+  const barDownload = document.getElementById("barDownload");
+  const barUpload = document.getElementById("barUpload");
+  const barPing = document.getElementById("barPing");
+
+  const shieldCheck = document.querySelector(".shield-check");
+
+  let connectionState = "disconnected"; // disconnected, connecting, connected
+  let selectedServer = {
+    name: "Netherlands",
+    city: "Amsterdam",
+    flag: "NL",
+    ping: 24,
+    ip: "104.244.42.5"
+  };
+  let selectedProtocol = "wireguard"; // wireguard, openvpn, ikev2
+  let metricsInterval = null;
+  let canvasAnimationId = null;
+
+  // Setup Protocol buttons
+  document.querySelectorAll(".proto-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (connectionState === "connecting") return;
+      document.querySelector(".proto-btn.active").classList.remove("active");
+      btn.classList.add("active");
+      selectedProtocol = btn.getAttribute("data-protocol");
+      
+      if (connectionState === "connected") {
+        // Trigger quick reconnect to apply protocol change
+        triggerReconnect();
+      }
+    });
+  });
+
+  const getMetricsByProtocol = (protocol, basePing) => {
+    switch (protocol) {
+      case "wireguard":
+        return {
+          download: 910 + Math.random() * 35,
+          upload: 450 + Math.random() * 25,
+          ping: Math.max(3, Math.round(basePing * 0.45))
+        };
+      case "openvpn":
+        return {
+          download: 370 + Math.random() * 40,
+          upload: 170 + Math.random() * 20,
+          ping: Math.round(basePing * 1.15)
+        };
+      case "ikev2":
+        return {
+          download: 560 + Math.random() * 30,
+          upload: 260 + Math.random() * 25,
+          ping: Math.round(basePing * 0.85)
+        };
+    }
+  };
+
+  const updateDashboardUI = () => {
+    if (connectionState === "disconnected") {
+      vpnToggleBtn.className = "vpn-toggle-btn disconnected";
+      toggleButtonText.textContent = "TAP TO CONNECT";
+      dashLiveDot.style.background = "#f43f5e";
+      dashLiveDot.style.boxShadow = "0 0 10px #f43f5e";
+      dashStatusText.textContent = "STATUS: DISCONNECTED";
+      
+      secureIp.className = "ip-val muted-text";
+      secureIp.textContent = "---.---.---.---";
+      secureLoc.textContent = "Tunnel Inactive";
+      
+      speedDownload.textContent = "0.0";
+      speedUpload.textContent = "0.0";
+      pingVal.textContent = "--";
+      
+      barDownload.style.width = "0%";
+      barUpload.style.width = "0%";
+      barPing.style.width = "0%";
+      
+      if (shieldCheck) shieldCheck.style.display = "none";
+      clearInterval(metricsInterval);
+      
+    } else if (connectionState === "connecting") {
+      vpnToggleBtn.className = "vpn-toggle-btn connecting";
+      toggleButtonText.textContent = "CONNECTING...";
+      dashLiveDot.style.background = "#fbbf24";
+      dashLiveDot.style.boxShadow = "0 0 10px #fbbf24";
+      dashStatusText.textContent = "STATUS: ESTABLISHING SECURE TUNNEL...";
+      
+      secureIp.className = "ip-val muted-text";
+      secureIp.textContent = "Negotiating...";
+      secureLoc.textContent = `Connecting to ${selectedServer.city}...`;
+      
+      if (shieldCheck) shieldCheck.style.display = "none";
+      
+    } else if (connectionState === "connected") {
+      vpnToggleBtn.className = "vpn-toggle-btn connected";
+      toggleButtonText.textContent = "CONNECTED";
+      dashLiveDot.style.background = "#10b981";
+      dashLiveDot.style.boxShadow = "0 0 10px #10b981";
+      dashStatusText.textContent = `CONNECTED TO ${selectedServer.city.toUpperCase()} (${selectedServer.flag}) via ${selectedProtocol.toUpperCase()}`;
+      
+      secureIp.className = "ip-val secure-text";
+      secureIp.textContent = selectedServer.ip;
+      secureLoc.textContent = `${selectedServer.city}, ${selectedServer.name}`;
+      
+      if (shieldCheck) shieldCheck.style.display = "block";
+      
+      // Start metrics loop
+      runMetricsLoop();
+    }
+  };
+
+  const runMetricsLoop = () => {
+    clearInterval(metricsInterval);
+    
+    const updateMetrics = () => {
+      const data = getMetricsByProtocol(selectedProtocol, selectedServer.ping);
+      speedDownload.textContent = data.download.toFixed(1);
+      speedUpload.textContent = data.upload.toFixed(1);
+      pingVal.textContent = data.ping;
+      
+      // Update bars
+      barDownload.style.width = `${Math.min(100, (data.download / 1000) * 100)}%`;
+      barUpload.style.width = `${Math.min(100, (data.upload / 500) * 100)}%`;
+      barPing.style.width = `${Math.min(100, (data.ping / 150) * 100)}%`;
+    };
+    
+    updateMetrics();
+    metricsInterval = setInterval(updateMetrics, 2000);
+  };
+
+  const triggerConnect = () => {
+    connectionState = "connecting";
+    updateDashboardUI();
+    
+    const phases = [
+      "STATUS: RESOLVING HOST IP...",
+      "STATUS: NEGOTIATING CRYPTO HANDSHAKE...",
+      "STATUS: ASSIGNING VIRTUAL INTERFACE...",
+      "STATUS: ENCRYPTING TUNNEL DATA..."
+    ];
+    
+    let phaseIdx = 0;
+    const phaseInterval = setInterval(() => {
+      if (phaseIdx < phases.length) {
+        dashStatusText.textContent = phases[phaseIdx++];
+      } else {
+        clearInterval(phaseInterval);
+        connectionState = "connected";
+        updateDashboardUI();
+      }
+    }, 350);
+  };
+
+  const triggerDisconnect = () => {
+    connectionState = "disconnected";
+    updateDashboardUI();
+  };
+
+  const triggerReconnect = () => {
+    clearInterval(metricsInterval);
+    connectionState = "connecting";
+    updateDashboardUI();
+    
+    setTimeout(() => {
+      connectionState = "connected";
+      updateDashboardUI();
+    }, 800);
+  };
+
+  if (vpnToggleBtn) {
+    vpnToggleBtn.addEventListener("click", () => {
+      if (connectionState === "disconnected") {
+        triggerConnect();
+      } else if (connectionState === "connected") {
+        triggerDisconnect();
+      }
+    });
+  }
+
+  // Connect Server buttons inside list
+  document.querySelectorAll(".btn-connect-server").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      const row = btn.closest(".server-row");
+      if (!row) return;
+      
+      selectedServer = {
+        name: row.getAttribute("data-country"),
+        city: row.getAttribute("data-city"),
+        flag: row.getAttribute("data-flag"),
+        ping: parseInt(row.getAttribute("data-ping"), 10),
+        ip: row.getAttribute("data-ip")
+      };
+      
+      // Update active protocol label
+      dashStatusText.textContent = `STATUS: CONNECTING TO ${selectedServer.city.toUpperCase()}...`;
+      
+      // Scroll to dashboard
+      const dashSection = document.getElementById("performance");
+      if (dashSection) {
+        dashSection.scrollIntoView({ behavior: "smooth" });
+      }
+      
+      if (connectionState === "connected") {
+        triggerReconnect();
+      } else {
+        triggerConnect();
+      }
+    });
+  });
+
+  // D. Visual Canvas Graph
+  const canvas = document.getElementById("trafficGraph");
+  if (canvas) {
+    const ctx = canvas.getContext("2d");
+    let offset = 0;
+    
+    const drawWave = () => {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      
+      ctx.strokeStyle = "rgba(6, 182, 212, 0.4)";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      
+      const width = canvas.width;
+      const height = canvas.height;
+      const isConnected = connectionState === "connected";
+      
+      for (let x = 0; x < width; x++) {
+        let y = height / 2;
+        if (isConnected) {
+          // Dynamic scrolling sine waves
+          const wave1 = Math.sin(x * 0.02 + offset) * 15;
+          const wave2 = Math.cos(x * 0.05 - offset * 0.5) * 8;
+          y = (height / 2) + wave1 + wave2;
+        } else if (connectionState === "connecting") {
+          // Jumpy static wave
+          y = (height / 2) + (Math.random() - 0.5) * 10;
+        } else {
+          // Flat line with tiny micro-noise
+          y = (height / 2) + (Math.sin(x * 0.1) * 0.5);
+        }
+        
+        if (x === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      
+      ctx.stroke();
+      
+      // Fill below curve
+      if (isConnected) {
+        ctx.lineTo(width, height);
+        ctx.lineTo(0, height);
+        ctx.fillStyle = "rgba(6, 182, 212, 0.04)";
+        ctx.fill();
+        offset += 0.07;
+      }
+      
+      canvasAnimationId = requestAnimationFrame(drawWave);
+    };
+    
+    // Set explicit width to avoid distortion
+    const resizeCanvas = () => {
+      canvas.width = canvas.parentElement.clientWidth;
+    };
+    resizeCanvas();
+    window.addEventListener("resize", resizeCanvas);
+    
+    drawWave();
+  }
+
+  // E. Dynamic Configuration Downloader
+  const btnGenerateConfig = document.getElementById("btnGenerateConfig");
+  const configStatus = document.getElementById("configStatus");
+
+  if (btnGenerateConfig) {
+    btnGenerateConfig.addEventListener("click", () => {
+      const platform = document.getElementById("configPlatform").value;
+      const serverCode = document.getElementById("configServer").value;
+      const serverSelect = document.getElementById("configServer");
+      const serverName = serverSelect.options[serverSelect.selectedIndex].text;
+      const protocol = document.getElementById("configProtocol").value;
+      
+      configStatus.className = "config-status";
+      configStatus.textContent = "Contacting key authentication authority...";
+      
+      setTimeout(() => {
+        configStatus.textContent = "Generating custom tunnel certificates...";
+        
+        setTimeout(() => {
+          configStatus.className = "config-status success";
+          configStatus.textContent = "Secure profile generated! Initiating download...";
+          
+          let fileContent = "";
+          let fileName = `lifetimefreevpn_${serverCode.toLowerCase()}_${protocol}.`;
+          
+          if (protocol === "openvpn") {
+            fileName += "ovpn";
+            fileContent = `#####################################################
+# LifetimeFreeVPN Client Profile
+# Server: ${serverName}
+# Platform: ${platform.toUpperCase()}
+# Protocol: OpenVPN (TUN Layer)
+#####################################################
+
+client
+dev tun
+proto udp
+remote ${serverCode.toLowerCase()}.free.lifetimevpn.net 1194
+resolv-retry infinite
+nobind
+persist-key
+persist-tun
+remote-cert-tls server
+cipher AES-256-GCM
+auth SHA256
+verb 3
+
+<ca>
+-----BEGIN CERTIFICATE-----
+MIIBtzCCASOgAwIBAgIEN0N4MzALBgcqhkjOOAQDBQAwRjERMA8GA1UEAxMIbHRm
+dnBuY2ExEjAQBgNVBAoTCUxURlZQTkxURDEhMB8GA1UECxMYVHVubmVsIEF1dGhv
+cml0eSBDZXJ0aWZpY2F0ZXMwHhcNMjYwNzA4MTkwMDAwWhcNMzYwNzA4MTkwMDAw
+WjBGMREwDwYDVQQDEwhsdGZ2cG5jYTESMBAGA1UEChMJTFRGVlBOVerification
+-----END CERTIFICATE-----
+</ca>
+<cert>
+-----BEGIN CERTIFICATE-----
+MIIDHzCCAgegAwIBAgIQCgEBAQABAAEAAQABAAEAAQAwDQYJKoZIhvcNAQELBQAw
+RjERMA8GA1UEAxMIbHRmdnBuY2ExEjAQBgNVBAoTCUxURlZQTkxURDEhMB8GA1UE
+CxMYVHVubmVsIEF1dGhvcml0eSBDZXJ0aWZpY2F0ZXMwHhcNMjYwNzA4MTkwMDAw
+WhcNMzYwNzA4MTkwMDAwWjA1MSMwIQYDVQQDExpMaWZldGltZUZyZWVWUE4tQ2xp
+ZW50LU1vY2swggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDhgQc9L verify
+-----END CERTIFICATE-----
+</cert>
+<key>
+-----BEGIN PRIVATE KEY-----
+MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDhgQc9Lz9aX24H
+bW6a7+P/vK3i2hH+r5N1bJvH7eL1H2t8xG5H9d8G4t9O9H8c7d8t8P8h7vD8Jt5D
+u9vO3t7d7f8d8u9v8d8f8d8u9t8h7f9D8d8v8H8d8f9D8v8u8d9f8D8d8t9v8D9d
+9D8v8H8d9f9D8v8u8d9f8D8d8t9v8D9d9D8v8H8d9f9D8v8u8d9f8D8d8t9v8D9d
+-----END PRIVATE KEY-----
+</key>
+key-direction 1
+`;
+          } else {
+            fileName += "conf";
+            fileContent = `#####################################################
+# LifetimeFreeVPN Client Profile
+# Server: ${serverName}
+# Platform: ${platform.toUpperCase()}
+# Protocol: WireGuard
+#####################################################
+
+[Interface]
+PrivateKey = aGdmbmh5dHJlZHNhZmRnaGprdXl0cmV3cWZhc2RmanV5dHJld2E=
+Address = 10.200.0.2/24
+DNS = 1.1.1.1, 8.8.8.8
+
+[Peer]
+PublicKey = M05DZHl1dHJld2FzZGZnaGprdXl0cmV3cWZhc2RmanV5dHJld2E=
+Endpoint = ${serverCode.toLowerCase()}.free.lifetimevpn.net:51820
+AllowedIPs = 0.0.0.0/0
+PersistentKeepalive = 25
+`;
+          }
+          
+          // Trigger file download
+          const blob = new Blob([fileContent], { type: "text/plain" });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = fileName;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          
+        }, 800);
+      }, 700);
+    });
+  }
+</script>
+
+<style is:global>
+  ::selection {
+    background: rgba(6, 182, 212, 0.3);
+    color: #fff;
+  }
+  html {
+    scrollbar-color: #1e293b transparent;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #1e293b, #0f172a);
+    border-radius: 10px;
+    border: 2px solid #030712;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #06b6d4, #3b82f6);
+  }
+  #scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    width: 0;
+    z-index: 100;
+    background: linear-gradient(90deg, #00f2fe, #4facfe, #8b5cf6);
+    box-shadow: 0 0 14px rgba(6, 182, 212, 0.8);
+    transition: width .1s linear;
+  }
+  #cursor-glow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 560px;
+    height: 560px;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+    background: radial-gradient(circle, rgba(6, 182, 212, 0.08), rgba(139, 92, 246, 0.04) 40%, transparent 62%);
+    opacity: 0;
+    transition: opacity .4s;
+    will-change: transform;
+  }
+  #cursor-glow.on {
+    opacity: 1;
+  }
+  .aurora {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .aurora span {
+    position: absolute;
+    display: block;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.3;
+    mix-blend-mode: screen;
+  }
+  .aurora .a1 {
+    width: 540px;
+    height: 540px;
+    background: #06b6d4;
+    top: -160px;
+    left: -120px;
+    animation: drift1 24s ease-in-out infinite;
+  }
+  .aurora .a2 {
+    width: 480px;
+    height: 480px;
+    background: #8b5cf6;
+    top: 24%;
+    right: -160px;
+    animation: drift2 28s ease-in-out infinite;
+  }
+  .aurora .a3 {
+    width: 440px;
+    height: 440px;
+    background: #3b82f6;
+    bottom: -180px;
+    left: 32%;
+    animation: drift3 32s ease-in-out infinite;
+  }
+  .grain {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.25;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.1) 0.5px, transparent 0.6px);
+    background-size: 4px 4px;
+    mix-blend-mode: overlay;
+  }
+  @keyframes drift1 {
+    0%, 100% { transform: translate(0,0) scale(1); }
+    50% { transform: translate(120px,80px) scale(1.15); }
+  }
+  @keyframes drift2 {
+    0%, 100% { transform: translate(0,0) scale(1); }
+    50% { transform: translate(-140px,60px) scale(1.1); }
+  }
+  @keyframes drift3 {
+    0%, 100% { transform: translate(0,0) scale(1); }
+    50% { transform: translate(80px,-90px) scale(1.18); }
+  }
+  
+  .glass-hover {
+    position: relative;
+    overflow: hidden;
+  }
+  .glass-hover::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity .35s;
+    background: radial-gradient(260px circle at var(--mx,50%) var(--my,50%), rgba(6, 182, 212, 0.15), transparent 60%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .glass-hover:hover::before {
+    opacity: 1;
+  }
+  .glass-hover > * {
+    position: relative;
+    z-index: 1;
+  }
+  .btn {
+    position: relative;
+    overflow: hidden;
+  }
+  .btn-primary::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -130%;
+    width: 55%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    transform: skewX(-20deg);
+    transition: left .7s ease;
+  }
+  .btn-primary:hover::after {
+    left: 140%;
+  }
+  .btn > * {
+    position: relative;
+    z-index: 1;
+  }
+  .gradient-text, .hero-title-2, .stat-num {
+    background-size: 220% auto;
+    animation: gradient-move 6s linear infinite;
+  }
+  .eyebrow {
+    box-shadow: 0 0 24px -6px rgba(6, 182, 212, 0.4);
+    backdrop-filter: blur(6px);
+  }
+  .section-title {
+    text-shadow: 0 2px 30px rgba(6, 182, 212, 0.12);
+  }
+  .nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    height: 2px;
+    width: 0;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #00f2fe, #8b5cf6);
+    box-shadow: 0 0 10px rgba(6, 182, 212, 0.7);
+    transition: width .3s ease;
+  }
+  .nav-links a:hover::after, .nav-links a.active::after {
+    width: 100%;
+  }
+  .nav-links a.active {
+    color: #fff;
+  }
+  .glass {
+    box-shadow: 0 24px 50px -28px rgba(0,0,0,0.85), inset 0 1px 0 rgba(255,255,255,0.05);
+  }
+  .float-card {
+    box-shadow: 0 18px 44px -18px rgba(0,0,0,0.9), inset 0 1px 0 rgba(255,255,255,0.05);
+  }
+  .core-shield {
+    box-shadow: 0 24px 60px -14px rgba(6, 182, 212, 0.5), inset 0 1px 0 rgba(255,255,255,0.15);
+    animation: pulse-glow 4s ease-in-out infinite;
+  }
+  .brand-mark {
+    box-shadow: 0 8px 22px -6px rgba(6, 182, 212, 0.4), inset 0 1px 0 rgba(255,255,255,0.15);
+  }
+  .fc-icon, .p-ico, .step-ico {
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
+    transition: transform .35s ease;
+  }
+  .glass-hover:hover .fc-icon, .glass-hover:hover .p-ico {
+    transform: translateY(-4px) scale(1.06);
+  }
+  .avatar {
+    box-shadow: 0 6px 16px -6px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.1);
+  }
+  .sec-lock {
+    animation: floaty 6s ease-in-out infinite;
+  }
+  .divider {
+    background: linear-gradient(90deg, transparent, rgba(6, 182, 212, 0.2), rgba(139, 92, 246, 0.2), transparent);
+    box-shadow: 0 0 20px rgba(6, 182, 212, 0.05);
+  }
+  @media (hover: none) {
+    #cursor-glow { display: none; }
+  }
+  @media (max-width: 640px) {
+    .aurora span { filter: blur(70px); opacity: 0.25; }
+  }
+
+  /* Server Rows styles */
+  .servers {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 8px;
+    overflow: hidden;
+  }
+  .srow {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr 0.9fr 1.2fr auto;
+    align-items: center;
+    gap: 16px;
+    padding: 15px 18px;
+    border-radius: 12px;
+    transition: background .2s;
+  }
+  .srow:not(.shead):hover {
+    background: rgba(255, 255, 255, 0.04);
+  }
+  .srow + .srow {
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+  }
+  .shead {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    padding-top: 6px;
+    padding-bottom: 12px;
+  }
+  .shead:hover {
+    background: none;
+  }
+  .scountry {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    font-size: 15px;
+  }
+  .sflag {
+    display: inline-grid;
+    place-items: center;
+    width: 34px;
+    height: 24px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #fff;
+  }
+  .scity {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .sping {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .pdot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex: none;
+  }
+  .pdot.good { background: #10b981; }
+  .pdot.mid { background: #fbbf24; }
+  .pdot.high { background: #f43f5e; }
+  
+  .sload {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .sbar {
+    flex: 1;
+    height: 6px;
+    border-radius: 100px;
+    background: rgba(255, 255, 255, 0.09);
+    overflow: hidden;
+  }
+  .sbar b {
+    display: block;
+    height: 100%;
+    border-radius: 100px;
+    background: linear-gradient(90deg, #06b6d4, #3b82f6);
+  }
+  .srow .sact, .srow > button {
+    justify-self: end;
+  }
+  .servers-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 22px;
+  }
+  .servers-note a {
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  @media (max-width: 760px) {
+    .srow {
+      grid-template-columns: 1.4fr 0.9fr auto;
+      gap: 12px;
+      padding: 14px 12px;
+    }
+    .scity, .shead .scity { display: none; }
+    .srow .sload { display: none; }
+    .shead .sload { display: none; }
+    .scountry { font-size: 14px; }
+  }
+  
+  /* Additional overrides and features */
+  .brand-mark {
+    background: linear-gradient(135deg, var(--blue), var(--cyan));
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.3);
+  }
+  .core-shield {
+    background: linear-gradient(135deg, var(--blue), var(--purple));
+  }
+  .sec-lock {
+    background: linear-gradient(135deg, var(--blue), var(--purple));
+  }
+  .bcheck {
+    background: linear-gradient(135deg, var(--blue), var(--cyan));
+  }
+  .av1 { background: linear-gradient(135deg, #06b6d4, #3b82f6); }
+  .av2 { background: linear-gradient(135deg, #8b5cf6, #3b82f6); }
+  .av3 { background: linear-gradient(135deg, #06b6d4, #8b5cf6); }
+  .av4 { background: linear-gradient(135deg, #1e293b, #0f172a); }
+</style>
