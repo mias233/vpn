@@ -1,7 +1,12 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import DotField from "../components/DotField.jsx";
 ---
 <Layout>
+  <!-- Interactive DotField Background -->
+  <div style="position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: 0.65;">
+    <DotField client:only="react" dotRadius={1.2} dotSpacing={16} cursorRadius={400} bulgeStrength={40} glowRadius={200} waveAmplitude={2} sparkle={true} />
+  </div>
   <nav class="nav" id="nav">
     <div class="container nav-inner">
       <a href="#home" class="brand">
