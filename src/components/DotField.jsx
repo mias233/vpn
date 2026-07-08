@@ -111,6 +111,13 @@ const DotField = memo(({
     function tick() {
       frameCount++;
       const dots = dotsRef.current;
+      if (dots.length === 0 && canvas) {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        if (rect.width > 0 && rect.height > 0) {
+          doResize();
+          return;
+        }
+      }
       const m = mouseRef.current;
       const { w, h } = sizeRef.current;
       const p = propsRef.current;
@@ -230,7 +237,7 @@ const DotField = memo(({
   }, [dotRadius, dotSpacing]);
 
   return (
-    <div className="dot-field-container" {...rest}>
+    <div className="dot-field-container" style={{ position: 'relative', width: '100%', height: '100%' }} {...rest}>
       <canvas
         ref={canvasRef}
         style={{
